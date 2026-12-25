@@ -20,11 +20,11 @@ const services = [
   {
     id: 'creative',
     index: '01',
-    kicker: 'Audio',
+    kicker: 'Video + audio',
     name: 'Creative',
     description:
-      'Audio production for radio, imaging, events and sound design.',
-    href: 'https://creative.mpdee.co.uk/',
+      'Free video editor for creators and professional audio production.',
+    href: 'https://mpdee-creative.co.uk/',
   },
   {
     id: 'development',
